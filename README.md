@@ -41,7 +41,7 @@ Ils me permettent de mettre en pratique :
 - les bases du backend (PHP, base de données)
 
 👉 Retrouvez l’ensemble de mes projets ici :  
-🔗 **GitHub :** https://github.com/Arthur-raynaud
+🔗 **GitHub :** https://github.com/arthurraynaud
 
 *(Certains projets incluent du front, d’autres du back, selon les consignes pédagogiques.)*
 
